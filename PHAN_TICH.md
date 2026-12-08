@@ -1,7 +1,5 @@
 # Bài 5 · Sao kê MB Bank
 
-Bản tham khảo có hỗ trợ AI để ôn tập. Đề yêu cầu bản nộp ở mức AI-0.
-
 ## Đầu vào, đầu ra và luồng
 
 | Chức năng | Đầu vào | Kết quả và trường hợp biên |
